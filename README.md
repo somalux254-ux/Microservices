@@ -1,0 +1,26 @@
+# Microservices
+
+Personal folder archive.
+
+- [Microservices/Accelerating Development Velocity using Docker.pdf](Microservices/Accelerating%20Development%20Velocity%20using%20Docker.pdf)
+- [Microservices/Advanced Microservices_.pdf](Microservices/Advanced%20Microservices_.pdf)
+- [Microservices/Building Microservices_.pdf](Microservices/Building%20Microservices_.pdf)
+- [Microservices/Developing Microservices with Node.js](Microservices/Developing%20Microservices%20with%20Node.js)
+- [Microservices/From APIs to Microservices_.pdf](Microservices/From%20APIs%20to%20Microservices_.pdf)
+- [Microservices/Kafka Streams in Action_.pdf](Microservices/Kafka%20Streams%20in%20Action_.pdf)
+- [Microservices/Kubernetes Microservices with Docker.pdf](Microservices/Kubernetes%20Microservices%20with%20Docker.pdf)
+- [Microservices/Mastering Microservices with Java.pdf](Microservices/Mastering%20Microservices%20with%20Java.pdf)
+- [Microservices/Microservice Architecture_.pdf](Microservices/Microservice%20Architecture_.pdf)
+- [Microservices/Microservices Architecture for eCommerce.pdf](Microservices/Microservices%20Architecture%20for%20eCommerce.pdf)
+- [Microservices/Microservices Best Practices for Java.pdf](Microservices/Microservices%20Best%20Practices%20for%20Java.pdf)
+- [Microservices/Microservices Deployment Cookbook_.pdf](Microservices/Microservices%20Deployment%20Cookbook_.pdf)
+- [Microservices/Microservices for the Enterprise_.pdf](Microservices/Microservices%20for%20the%20Enterprise_.pdf)
+- [Microservices/Microservices from Day One.pdf](Microservices/Microservices%20from%20Day%20One.pdf)
+- [Microservices/Microservices from Theory to Practice_.pdf](Microservices/Microservices%20from%20Theory%20to%20Practice_.pdf)
+- [Microservices/Microservices in Action_.pdf](Microservices/Microservices%20in%20Action_.pdf)
+- [Microservices/Microservices Patterns_.pdf](Microservices/Microservices%20Patterns_.pdf)
+- [Microservices/PHP Microservices_.pdf](Microservices/PHP%20Microservices_.pdf)
+- [Microservices/Pro DevOps with Google Cloud Platform_.pdf](Microservices/Pro%20DevOps%20with%20Google%20Cloud%20Platform_.pdf)
+- [Microservices/Production - Ready Microservices_.pdf](Microservices/Production%20-%20Ready%20Microservices_.pdf)
+- [Microservices/Python Microservices Development_.pdf](Microservices/Python%20Microservices%20Development_.pdf)
+- [Microservices/Spring Microservices_.pdf](Microservices/Spring%20Microservices_.pdf)
